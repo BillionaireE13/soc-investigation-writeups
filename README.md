@@ -2,13 +2,22 @@
 
 Structured investigations demonstrating alert triage, evidence analysis, incident response and clear technical communication.
 
-**Status:** Case methodology and first scenario prepared; no completed investigations verified.
+**Status:** Two guided SOC investigations completed and platform-validated; independent investigations remain a development goal.
+
+## Completed guided case studies
+
+| Case | Skills | Status |
+|---|---|---|
+| [001 — Phishing email investigation](cases/001-phishing-email-investigation.md) | Email authentication, social engineering, triage | Completed with guidance |
+| [002 — Active Directory domain discovery](cases/002-active-directory-domain-discovery.md) | Windows process ancestry, privileged activity, escalation | Completed with guidance |
+
+[TryHackMe SOC L1 Alert Reporting milestone](training/soc-l1-alert-reporting.md) — 6 tasks completed, 80 points earned, December 4, 2026.
 
 ## Case backlog
 | Scenario | Evidence | Status |
 |---|---|---|
 | [Authentication burst](cases/authentication-burst.md) | Authentication logs | Planned |
-| Phishing email | Sanitized headers and indicators | Planned |
+| Independent phishing investigation | Sanitized headers and indicators | Planned |
 | Suspicious PowerShell | Process and script logs | Planned |
 | Privileged group change | Account and group audit events | Planned |
 | Suspicious DNS activity | DNS logs and packet captures | Planned |
