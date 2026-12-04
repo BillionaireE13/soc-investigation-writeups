@@ -13,6 +13,8 @@ Structured investigations demonstrating alert triage, evidence analysis, inciden
 
 [TryHackMe SOC L1 Alert Reporting milestone](training/soc-l1-alert-reporting.md) — 6 tasks completed, 80 points earned, December 4, 2026.
 
+[TryHackMe SOC L1 Alert Triage](training/soc-l1-alert-triage.md) — 100% complete, 6 tasks and 3 validated triage exercises. Completion evidence reviewed December 4, 2026.
+
 ## Case backlog
 | Scenario | Evidence | Status |
 |---|---|---|
