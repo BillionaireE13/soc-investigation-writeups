@@ -17,6 +17,8 @@ Structured investigations demonstrating alert triage, evidence analysis, inciden
 
 [CompTIA CySA+ Container Hardening lab](training/cysa-container-hardening.md) — guided hands-on lab: exploited three container misconfigurations, then hardened and validated with CIS Docker Benchmark controls. Completed December 9, 2026.
 
+[CompTIA CySA+ Zero Trust Policy lab](training/cysa-zero-trust-policy.md) — guided hands-on lab: enforced least privilege and privileged-access audit controls in Active Directory, then validated with a posture report. Completed December 10, 2026.
+
 ## Case backlog
 | Scenario | Evidence | Status |
 |---|---|---|
