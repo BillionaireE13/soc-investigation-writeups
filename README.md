@@ -33,4 +33,6 @@ Scope → preserve evidence → timeline → hypotheses → validation → verdi
 
 Use the [case report template](case-template.md) for each investigation. Include actual queries, evidence, severity rationale, alternative explanations and escalation decisions. Map MITRE ATT&CK only when observed behavior supports the technique. A detection does not automatically establish compromise.
 
+Training write-ups follow a repeatable process: see [how I document labs](docs/lab-workflow.md).
+
 Training platform content must comply with its publication rules. No confidential employer information or fabricated findings.
